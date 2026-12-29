@@ -1,0 +1,103 @@
+[
+  {
+    "id": "demo-1",
+    "place": "Patio del sol",
+    "habitat": "Jardín",
+    "startedAt": "2026-12-19T12:00:00.000Z",
+    "finished": false,
+    "readings": [
+      {
+        "name": "Cuculí",
+        "together": 2,
+        "note": "Junto al bebedero"
+      },
+      {
+        "name": "Chilalo",
+        "together": 1,
+        "note": "En el muro"
+      },
+      {
+        "name": "Cuculí",
+        "together": 5,
+        "note": ""
+      },
+      {
+        "name": "Turtupilín",
+        "together": 2,
+        "note": "Entre las ramas"
+      },
+      {
+        "name": "Cuculí",
+        "together": 3,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "demo-2",
+    "place": "Patio del sol",
+    "habitat": "Jardín",
+    "startedAt": "2026-12-16T12:00:00.000Z",
+    "finished": true,
+    "readings": [
+      {
+        "name": "Cuculí",
+        "together": 4,
+        "note": ""
+      },
+      {
+        "name": "Turtupilín",
+        "together": 1,
+        "note": ""
+      },
+      {
+        "name": "Gorrión",
+        "together": 3,
+        "note": "Cerca del cerco"
+      }
+    ]
+  },
+  {
+    "id": "demo-3",
+    "place": "Patio del sol",
+    "habitat": "Jardín",
+    "startedAt": "2026-12-11T12:00:00.000Z",
+    "finished": true,
+    "readings": [
+      {
+        "name": "Chilalo",
+        "together": 2,
+        "note": ""
+      },
+      {
+        "name": "Cuculí",
+        "together": 3,
+        "note": ""
+      },
+      {
+        "name": "Gorrión",
+        "together": 2,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "demo-4",
+    "place": "Mirador azul",
+    "habitat": "Humedal",
+    "startedAt": "2026-12-09T12:00:00.000Z",
+    "finished": true,
+    "readings": [
+      {
+        "name": "Garza blanca",
+        "together": 3,
+        "note": "En la orilla"
+      },
+      {
+        "name": "Pato colorado",
+        "together": 6,
+        "note": ""
+      }
+    ]
+  }
+]
