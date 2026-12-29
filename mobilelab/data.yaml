@@ -1,0 +1,6 @@
+schema_version: 1
+resources:
+  visits:
+    path: /api/visits
+    id: id
+    seed: seeds/visits.json
